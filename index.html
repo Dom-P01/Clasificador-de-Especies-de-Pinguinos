@@ -7,7 +7,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1, shrink-to-fit=no"
     />
-    <title>Stlite app</title>
+    <title>Clasificador de Pingüinos</title>
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@stlite/browser@0.90.9/build/stlite.css"
@@ -176,17 +176,7 @@ with st.expander("¿Cómo se realizó este proyecto?"):
 },
   },
   document.getElementById("root")
-)
-
-function base64ToU8A(base64) {
-  const s = atob(base64);
-  const len = s.length;
-  const buf = new Uint8Array(len);
-  for (let i = 0; i < len; i++) {
-    buf[i] = s.charCodeAt(i);
-  }
-  return buf;
-}
+);
     </script>
   </body>
   <!-- Generated from Stlite Sharing (https://edit.share.stlite.net/), and the source version is 29defa696001957a3591118e4e895e1a2a336c3b -->
